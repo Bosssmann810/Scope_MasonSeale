@@ -1,0 +1,8 @@
+C:\mason unity\Scope_MasonSeale\Scope_MasonSeale\bin\Debug\Scope_MasonSeale.exe.config
+C:\mason unity\Scope_MasonSeale\Scope_MasonSeale\bin\Debug\Scope_MasonSeale.exe
+C:\mason unity\Scope_MasonSeale\Scope_MasonSeale\bin\Debug\Scope_MasonSeale.pdb
+C:\mason unity\Scope_MasonSeale\Scope_MasonSeale\obj\Debug\Scope_MasonSeale.csproj.AssemblyReference.cache
+C:\mason unity\Scope_MasonSeale\Scope_MasonSeale\obj\Debug\Scope_MasonSeale.csproj.CoreCompileInputs.cache
+C:\mason unity\Scope_MasonSeale\Scope_MasonSeale\obj\Debug\Scope_MasonSeale.exe
+C:\mason unity\Scope_MasonSeale\Scope_MasonSeale\obj\Debug\Scope_MasonSeale.pdb
+C:\mason unity\Scope_MasonSeale\Scope_MasonSeale\obj\Debug\Scope_MasonSeale.exe.config
